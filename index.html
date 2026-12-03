@@ -477,6 +477,36 @@
         </div>
       </article>
 
+      <!-- Case: REIT shock detector -->
+      <article class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Shock Detection in REIT Markets case study. Press to flip.">
+        <div class="flip-inner">
+          <div class="face front">
+            <div class="media"><img src="projects/reit-shock-detector/reit-house.jpg" alt="Wooden house model next to REIT letter blocks and stacks of coins" /></div>
+            <div class="body">
+              <span class="meta">MGSC 673 · Deep learning project</span>
+              <h3>Shock Detection in REIT Markets</h3>
+              <p class="tagline">When does real estate stop behaving normally?</p>
+              <div class="tags"><span>PyTorch</span><span>Autoencoders</span><span>LSTM</span></div>
+              <span class="hint">Flip for the case study</span>
+            </div>
+          </div>
+          <div class="face back">
+            <h3>Shock Detection in REIT Markets</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Flag days when 13 US REITs stop moving the way they usually do, not only days with big drops.</dd></div>
+              <div><dt>Approach</dt><dd>Autoencoders learn normal daily returns (2010–2017); reconstruction error is the shock score. Compared with an LSTM, PCA and a drop rule over eight experiments.</dd></div>
+              <div><dt>Tools</dt><dd>Python, PyTorch, scikit-learn</dd></div>
+              <div><dt>Findings</dt><dd>Detects the unseen 2008 crisis far better than a drop rule. COVID-19 hit retail hardest; SVB hit offices most.</dd></div>
+            </dl>
+            <div class="bars" aria-label="Event AUC on the 2008 crisis, never seen in training">
+              <div class="bar"><span>Autoencoder, 2008</span><i style="--w:97%"></i><b>0.97</b></div>
+              <div class="bar"><span>Drop rule, 2008</span><i style="--w:45%"></i><b>0.45</b></div>
+            </div>
+            <div class="links"><a href="https://github.com/astridphilippet/reit-shock-detector" target="_blank" rel="noopener noreferrer">Project files</a></div>
+          </div>
+        </div>
+      </article>
+
       <!-- Case 5: SQL -->
       <article class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="ACME Simulators database case study. Press to flip.">
         <div class="flip-inner">
@@ -881,7 +911,7 @@
 
   /* ---------- Skills map ---------- */
   var skillInfo = {
-    python: { name: "Python", projects: ["Real Estate Price Estimation", "Halloween and Crime in Montréal", "Strava Kudos Analysis", "MRT Distance and House Prices"], target: "#projects" },
+    python: { name: "Python", projects: ["Real Estate Price Estimation", "Halloween and Crime in Montréal", "Strava Kudos Analysis", "MRT Distance and House Prices", "Shock Detection in REIT Markets"], target: "#projects" },
     stats: { name: "Regression & statistics", projects: ["Real Estate Price Estimation", "Strava Kudos Analysis", "Halloween and Crime in Montréal"], target: "#projects" },
     causal: { name: "Causal inference", projects: ["MRT Distance and House Prices"], target: "#projects" },
     bayes: { name: "Bayesian modelling", projects: ["Halloween and Crime in Montréal"], target: "#projects" },
